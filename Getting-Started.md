@@ -41,7 +41,7 @@ bot.get(/Hi|Hey|Hello|Yo/i, message => {
 Let's explain the code, it's pretty simple.
 
 1. First of all, you have to import the message types you want to use,
-as you see, here I'm importing `Message`, which sends a simple message out.
+as you see, here I'm importing [`Message`](/mdibaiee/node-telegram-api/wiki/Type:-Message), which sends a simple message out.
 
 2. Then I create a bot instance, with my [token](https://core.telegram.org/bots/api#authorizing-your-bot).
 
