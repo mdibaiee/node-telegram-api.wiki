@@ -52,7 +52,7 @@ In case of an string, the message should "start" with the string, that is, the s
 ```javascript
 // Match messages containing mentions
 
-bot.get(/\@\w+/, message => {
+bot.get(/@\w+/, message => {
   console.log(message);
 });
 ```
