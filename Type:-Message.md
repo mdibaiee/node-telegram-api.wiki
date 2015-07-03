@@ -1,0 +1,21 @@
+Message
+=======
+
+Sends a [Message](https://core.telegram.org/bots/api#sendmessage)
+
+Here is the chainable method equivalent of each option:
+
+* **to** => chat_id
+* **text** => text
+* **preview** => disable_web_page_preview (The option is inversed, e.g. preview(false) will set the option to true, therefore disabling previews)
+* **reply** => reply_to_message_id 
+* **keyboard** => reply_markup (Accepts a [Keyboard](Keyboard) instance)
+
+```javascript
+new Message()
+    .to(chat.id)
+    .text('Hi')
+    .preview(false)
+    .reply(message_id)
+    .keyboard(kb)
+```
