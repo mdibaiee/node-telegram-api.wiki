@@ -23,6 +23,8 @@ new Bot({
 
 The update property is the object send to [`getUpdates`](https://core.telegram.org/bots/api#getupdates) method.
 
+-----
+
 #####Methods
 
 ######start
