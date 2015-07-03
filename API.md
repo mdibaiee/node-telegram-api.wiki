@@ -79,3 +79,14 @@ Sends a message.
 const msg = new Message().to(chatId).text('Yo');
 bot.send(msg);
 ```
+
+#####Properties
+
+######api
+Each bot has an `api` property which gives direct access to Telegram API methods.
+
+The `api` property is actually an [`API`](https://github.com/mdibaiee/node-telegram-api/blob/master/lib/api.js) instance.
+
+```javascript
+bot.api.sendChatAction({chat_id: 999, action: 'typing'});
+```
