@@ -23,6 +23,8 @@ new Bot({
 
 The update property is the object send to [`getUpdates`](https://core.telegram.org/bots/api#getupdates) method.
 
+#####Methods
+
 ######start
 Gets information about the bot and then either
 
@@ -43,6 +45,8 @@ bot.start({
 
 See [`webhook.js`](https://github.com/mdibaiee/node-telegram-api/blob/master/lib/webhook.js) and [`poll.js`](https://github.com/mdibaiee/node-telegram-api/blob/master/lib/poll.js) for more info about them.
 
+-----
+
 ######get
 Listens on specific message matching the pattern which can be an string or a regexp.
 
@@ -59,6 +63,8 @@ bot.get(/@\w+/, message => {
 
 The argument passed to callback is a [Message](https://core.telegram.org/bots/api#message).
 
+-----
+
 ######command
 Listens on a command call.
 
@@ -72,6 +78,8 @@ bot.command('test', message => {
 });
 ```
 
+-----
+
 ######send
 Sends a message.
 
@@ -79,6 +87,8 @@ Sends a message.
 const msg = new Message().to(chatId).text('Yo');
 bot.send(msg);
 ```
+
+-----
 
 #####Properties
 
