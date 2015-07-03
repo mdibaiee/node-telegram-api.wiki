@@ -9,4 +9,5 @@ Here is the chainable method equivalent of each option:
 * **message** => message_id
 
 ```javascript
-new Forward().from(chat.id).message(message_id).to(another_chat.id)
+new Forward().from(chat.id).message(message_id).to(another_chat.id);
+```
