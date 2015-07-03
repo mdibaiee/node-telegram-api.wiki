@@ -9,6 +9,7 @@ Sections
 --------
 
 * [Getting Started](Getting-Started)
-* [Examples](examples)
-* [API](api)
-* [Types](types)
+* [Examples](Examples)
+* [API](API)
+* [Types](Types)
+* [FAQ](FAQ)
