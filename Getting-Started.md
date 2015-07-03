@@ -40,13 +40,15 @@ bot.get(/Hi|Hey|Hello|Yo/i, message => {
 
 Let's explain the code, it's pretty simple.
 
-First of all, you have to import the message types you want to use,
+1. First of all, you have to import the message types you want to use,
 as you see, here I'm importing `Message`, which sends a simple message out.
 
-Then I create a bot instance, with my [token](https://core.telegram.org/bots/api#authorizing-your-bot).
+2. Then I create a bot instance, with my [token](https://core.telegram.org/bots/api#authorizing-your-bot).
 
-By calling `bot.start()` the bot starts polling updates from the server.
+3. By calling `bot.start()` the bot starts polling updates from the server.
 
-Then I simply listen on messages which pass the RegExp test, when I get such message, I create a new `Message` instance called answer, set it's target to the chat the [original message](https://core.telegram.org/bots/api#message) came from, and give it a text.
+4. Then I simply listen on messages which pass the RegExp test, when I get such message, I create a new `Message` instance called answer, set it's target to the chat the [original message](https://core.telegram.org/bots/api#message) came from, and give it a text.
 
-I give my message to bot and ask him to send it, that's it.
+5. I give my message to bot and ask him to send it.
+
+That's it, try it yourself, it's cool. :sunglasses: 
