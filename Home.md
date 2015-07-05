@@ -11,7 +11,7 @@ Sections
 --------
 
 * [Getting Started](Getting-Started)
+* [Bot](Bot)
 * [Commands](Commands)
-* [API](API)
 * [Types](Types)
 * [FAQ](FAQ)
