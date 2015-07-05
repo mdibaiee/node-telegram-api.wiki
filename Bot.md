@@ -1,4 +1,4 @@
-API
+Bot
 ===
 
 I've tried to keep the API as simple as possible, still, if you have any suggestions about simplifying the API, please fill an issue. We're still in beta and changing API is kinda natural at this stage.
@@ -14,7 +14,7 @@ The class used to create new bots, it takes a single argument, an `options` obje
 new Bot({
   token: '123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11',
   update: {
-    timeout: 0.5,
+    timeout: 20,
     offset: 0,
     limit: 100
   }
