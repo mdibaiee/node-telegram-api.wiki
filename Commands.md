@@ -1,7 +1,7 @@
 Commands
 ========
 
-You can listen on incoming command requests using the `command` method of bot.
+You can listen on incoming command requests using the `command` method of bot. Commands can use the argument parser of `telegram-api` which parses commands for you.
 
 Commands have two syntaxes:
 
@@ -18,6 +18,30 @@ bot.command('say', message => {
 // /say Hi => Hi
 // /say@JavaScriptBot => Hi
 ```
+
+###Arguments
+Arguments are split into three types
+
+* Required => `<argname>`
+* Optional => `[argname]`
+* Rest => `...argname` this type allow for multi-word arguments which take up *rest* of the arguments
+
+```javascript
+bot.command('fetch <url> [repeat]', message => {
+  console.log(message.args);
+});
+// Saying "/fetch dat 5" will log => { url: 'dat', repeat: '5' }
+```
+
+Rest
+```
+bot.command('say ...msg', message => {
+  console.log(message.args.msg);
+});
+// Saying "/say hey wassup" will log => {msg: 'hey wassup'}
+```
+
+###Not Found
 
 You can listen on `command-notfound` event of bot to get notified about commands which you are not accepting. Please note that it's a good practice not to spam groups about commands you don't support, so we suggest you don't sends messages like "Command Not Found!" to groups.
 
