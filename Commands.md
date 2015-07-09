@@ -22,9 +22,10 @@ bot.command('say', message => {
 ###Arguments
 Arguments are split into three types
 
-* Required => `<argname>`
+* Required => `<argname>` – If a required argument is not supplied, the bot will ask for it with this message:
+`Enter value for ${argname}`, and the listener is called only when all the required arguments have been supplied
 * Optional => `[argname]`
-* Rest => `...argname` this type allow for multi-word arguments which take up *rest* of the arguments
+* Rest => `...argname` – This type allow for multi-word arguments which take up *rest* of the arguments
 
 ```javascript
 bot.command('fetch <url> [repeat]', message => {
