@@ -35,7 +35,7 @@ bot.command('fetch <url> [repeat]', message => {
 ```
 
 Rest
-```
+```javascript
 bot.command('say ...msg', message => {
   console.log(message.args.msg);
 });
