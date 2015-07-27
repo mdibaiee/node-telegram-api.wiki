@@ -102,3 +102,18 @@ The `api` property is actually an [`API`](https://github.com/mdibaiee/node-teleg
 ```javascript
 bot.api.sendChatAction({chat_id: 999, action: 'typing'});
 ```
+
+-----
+
+#####Events
+
+######update
+The update event is emitted whenever there is a response to `getUpdate`.
+
+```javascript
+bot.on('update', update => {
+  if (update.message.audio) {
+    console.log('Got an audio from the user!');
+  }
+});
+```
