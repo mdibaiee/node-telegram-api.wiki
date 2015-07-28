@@ -36,8 +36,9 @@ Gets information about the bot and then either
 Emits an `update` event after getting updates with the [`Update`](https://core.telegram.org/bots/api#update) response from server.
 
 ```javascript
-bot.start(); // polling
+bot.start(); // long-polling
 
+// webhooks
 bot.start({
   url: 'myserver.com', // HTTPS url to listen on POST requests coming from the Telegram API
   port: 443,
