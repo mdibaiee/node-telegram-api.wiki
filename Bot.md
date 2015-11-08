@@ -91,6 +91,13 @@ const msg = new Message().to(chatId).text('Yo');
 bot.send(msg);
 ```
 
+######stop
+Stops the bot from listening on updates / closes webserver in case of webhooks.
+
+```javascript
+bot.stop();
+```
+
 -----
 
 #####Properties
