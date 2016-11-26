@@ -46,7 +46,7 @@ bot.command('say ...msg', message => {
 
 You can listen on `command-notfound` event of bot to get notified about commands which you are not accepting. Please note that it's a good practice not to spam groups about commands you don't support, so we suggest you don't sends messages like "Command Not Found!" to groups.
 
-To do this, you should now that groups have negative `chat.id`s, so you can detect if the message is coming from a group or not, see this:
+To do this, you should know that groups have negative `chat.id`s, so you can detect if the message is coming from a group or not, see this:
 
 ```javascript
 bot.on('command-notfound', message => {
