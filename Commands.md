@@ -19,7 +19,7 @@ bot.command('say', message => {
 // /say@JavaScriptBot => Hi
 ```
 
-###Arguments
+## Arguments
 Arguments are split into three types
 
 * Required => `<argname>` – If a required argument is not supplied, the bot will ask for it with this message:
@@ -42,7 +42,7 @@ bot.command('say ...msg', message => {
 // Saying "/say hey wassup" will log => {msg: 'hey wassup'}
 ```
 
-###Not Found
+## Not Found
 
 You can listen on `command-notfound` event of bot to get notified about commands which you are not accepting. Please note that it's a good practice not to spam groups about commands you don't support, so we suggest you don't sends messages like "Command Not Found!" to groups.
 
