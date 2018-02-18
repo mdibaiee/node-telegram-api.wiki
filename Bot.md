@@ -8,6 +8,7 @@ This section is for the base module API. Each type has it's own documentation wh
 -------
 
 ####Bot
+
 The class used to create new bots, it takes a single argument, an `options` object.
 
 ```javascript
@@ -28,6 +29,7 @@ The update property is the object send to [`getUpdates`](https://core.telegram.o
 #####Methods
 
 ######start
+
 Gets information about the bot and then either
 
 * If no arguments are passed, starts polling updates from API
@@ -51,6 +53,7 @@ See [`webhook.js`](https://github.com/mdibaiee/node-telegram-api/blob/master/lib
 -----
 
 ######get
+
 Listens on specific message matching the pattern which can be an string or a regexp.
 
 In case of an string, the message should "start" with the string, that is, the string is converted to
@@ -69,6 +72,7 @@ The argument passed to callback is a [Message](https://core.telegram.org/bots/ap
 -----
 
 ######command
+
 Listens on a command call.
 
 Commands start with `/`, but you should not include it.
@@ -84,6 +88,7 @@ bot.command('test', message => {
 -----
 
 ######send
+
 Sends a message.
 
 ```javascript
@@ -92,6 +97,7 @@ bot.send(msg);
 ```
 
 ######stop
+
 Stops the bot from listening on updates / closes webserver in case of webhooks.
 
 ```javascript
@@ -103,6 +109,7 @@ bot.stop();
 #####Properties
 
 ######api
+
 Each bot has an `api` property which gives direct access to Telegram API methods.
 
 The `api` property is actually an [`API`](https://github.com/mdibaiee/node-telegram-api/blob/master/lib/api.js) instance.
@@ -116,6 +123,7 @@ bot.api.sendChatAction({chat_id: 999, action: 'typing'});
 #####Events
 
 ######update
+
 The update event is emitted whenever there is a response to `getUpdate`.
 
 ```javascript
@@ -124,4 +132,12 @@ bot.on('update', update => {
     console.log('Got an audio from the user!');
   }
 });
+
+######error
+
+The error event is emitted whenever an error happens during polling, sending a message or processing messages.
+
+```javascript
+bot.on('error', e => console.error(e));
+```
 ```
