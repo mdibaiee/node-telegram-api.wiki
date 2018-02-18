@@ -132,12 +132,12 @@ bot.on('update', update => {
     console.log('Got an audio from the user!');
   }
 });
+```
 
-######error
+######error (since 2.0.0)
 
 The error event is emitted whenever an error happens during polling, sending a message or processing messages.
 
 ```javascript
 bot.on('error', e => console.error(e));
-```
 ```
