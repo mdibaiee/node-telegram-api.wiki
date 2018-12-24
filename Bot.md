@@ -7,7 +7,7 @@ This section is for the base module API. Each type has it's own documentation wh
 
 -------
 
-####Bot
+#### Bot
 
 The class used to create new bots, it takes a single argument, an `options` object.
 
@@ -26,9 +26,9 @@ The update property is the object send to [`getUpdates`](https://core.telegram.o
 
 -----
 
-#####Methods
+##### Methods
 
-######start
+###### start
 
 Gets information about the bot and then either
 
@@ -52,7 +52,7 @@ See [`webhook.js`](https://github.com/mdibaiee/node-telegram-api/blob/master/lib
 
 -----
 
-######get
+###### get
 
 Listens on specific message matching the pattern which can be an string or a regexp.
 
@@ -71,7 +71,7 @@ The argument passed to callback is a [Message](https://core.telegram.org/bots/ap
 
 -----
 
-######command
+###### command
 
 Listens on a command call.
 
@@ -87,7 +87,7 @@ bot.command('test', message => {
 
 -----
 
-######send
+###### send
 
 Sends a message.
 
@@ -96,7 +96,7 @@ const msg = new Message().to(chatId).text('Yo');
 bot.send(msg);
 ```
 
-######stop
+###### stop
 
 Stops the bot from listening on updates / closes webserver in case of webhooks.
 
@@ -106,9 +106,9 @@ bot.stop();
 
 -----
 
-#####Properties
+##### Properties
 
-######api
+###### api
 
 Each bot has an `api` property which gives direct access to Telegram API methods.
 
@@ -120,9 +120,9 @@ bot.api.sendChatAction({chat_id: 999, action: 'typing'});
 
 -----
 
-#####Events
+##### Events
 
-######update
+###### update
 
 The update event is emitted whenever there is a response to `getUpdate`.
 
@@ -134,7 +134,7 @@ bot.on('update', update => {
 });
 ```
 
-######error (since 2.0.0)
+###### error (since 2.0.0)
 
 The error event is emitted whenever an error happens during polling, sending a message or processing messages.
 
